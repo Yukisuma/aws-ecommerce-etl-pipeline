@@ -1,0 +1,18 @@
+# ── Credentials (NEVER commit these!) ────────────────────────
+.env
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+env/
+
+# ── Generated data (large files) ─────────────────────────────
+datasets/*.csv
+reports/*.json
+logs/*.log
+
+# ── macOS ─────────────────────────────────────────────────────
+.DS_Store
